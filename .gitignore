@@ -1,0 +1,10 @@
+node_modules/
+dist/
+
+.env
+
+# Generated storage — screenshots, sessions, tutorials
+src/storage/
+
+# Stagehand source (local reference copy, not part of this project)
+stagehand-core-library/
